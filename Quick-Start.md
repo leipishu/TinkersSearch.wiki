@@ -2,7 +2,9 @@
 
 ---
 
-### 快速开始 {#c-快速开始}
+## 中文
+
+## 快速开始
 
 #### 基本操作
 
@@ -33,9 +35,13 @@
 
 ---
 
+#
+
 ---
 
-### Quick Start {#e-quick-start}
+## English
+
+## Quick Start
 
 #### Basic Usage
 
@@ -65,3 +71,5 @@
 - Click the `◀` button on the left side
 
 ---
+
+#

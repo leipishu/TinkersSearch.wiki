@@ -2,7 +2,9 @@
 
 ---
 
-### 收藏功能 {#c-收藏功能}
+## 中文
+
+## 收藏功能
 
 收藏系统允许您标记常用流体以便快速访问。
 
@@ -36,9 +38,13 @@
 
 ---
 
+#
+
 ---
 
-### Favorites {#e-favorites}
+## English
+
+## Favorites
 
 The favorites system allows you to bookmark frequently used fluids for quick access.
 
@@ -71,3 +77,5 @@ Favorites are stored in:
 You can manually edit this file, but be careful not to corrupt it.
 
 ---
+
+#

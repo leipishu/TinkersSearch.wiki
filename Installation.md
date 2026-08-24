@@ -2,7 +2,9 @@
 
 ---
 
-### 安装 {#c-安装}
+## 中文
+
+## 安装
 
 #### 前置要求
 
@@ -24,9 +26,13 @@
 
 ---
 
+#
+
 ---
 
-### Installation {#e-installation}
+## English
+
+## Installation
 
 #### Requirements
 
@@ -47,3 +53,5 @@
 5. Press the **F** key or click the tab button on the left side to open the panel
 
 ---
+
+#

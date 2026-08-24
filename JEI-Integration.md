@@ -2,7 +2,9 @@
 
 ---
 
-### JEI 集成 {#c-jei-集成}
+## 中文
+
+## JEI 集成
 
 TinkersSearch 与 JEI 集成，可直接从搜索面板查询配方信息。
 
@@ -20,9 +22,13 @@ TinkersSearch 与 JEI 集成，可直接从搜索面板查询配方信息。
 
 ---
 
+#
+
 ---
 
-### JEI Integration {#e-jei-integration}
+## English
+
+## JEI Integration
 
 TinkersSearch integrates with JEI to provide recipe information directly from the search panel.
 
@@ -39,3 +45,5 @@ TinkersSearch integrates with JEI to provide recipe information directly from th
 If JEI is not installed, the icon area becomes unclickable and no JEI-related text is displayed. All other functions work normally.
 
 ---
+
+#

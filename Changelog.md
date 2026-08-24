@@ -2,7 +2,9 @@
 
 ---
 
-### 版本历史 {#c-版本历史}
+## 中文
+
+## 版本历史
 
 #### 1.5.1 - 2026-08-24
 
@@ -55,7 +57,9 @@
 
 ---
 
-### Version History {#e-version-history}
+## English
+
+## Version History
 
 #### 1.5.1 - 2026-08-24
 

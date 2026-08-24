@@ -2,7 +2,9 @@
 
 ---
 
-### 搜索面板 {#c-搜索面板}
+## 中文
+
+## 搜索面板
 
 #### 布局说明
 
@@ -57,9 +59,13 @@
 
 ---
 
+#
+
 ---
 
-### Search Panel {#e-search-panel}
+## English
+
+## Search Panel
 
 #### Layout
 
@@ -113,3 +119,5 @@
 - ⚪ No border: Normal state
 
 ---
+
+#

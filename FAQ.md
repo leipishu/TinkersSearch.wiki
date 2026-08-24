@@ -2,7 +2,9 @@
 
 ---
 
-### 常见问题 {#c-常见问题}
+## 中文
+
+## 常见问题
 
 #### 一般问题
 
@@ -70,9 +72,13 @@
 
 ---
 
+#
+
 ---
 
-### FAQ {#e-faq}
+## English
+
+## FAQ
 
 #### General Questions
 
@@ -139,3 +145,5 @@ A: Yes, copy the `tinkerssearch_favorites.json` file between clients.
 A: The fluid is in your favorites but not currently in the smeltery. Clicking the card does nothing.
 
 ---
+
+#

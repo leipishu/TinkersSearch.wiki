@@ -1,10 +1,10 @@
 # TinkersSearch Wiki / 文档
 
-[中文](#中文文档) | [English](#english-documentation)
+[中文](#中文) | [English](#english)
 
 ---
 
-# 中文文档
+## 中文
 
 ## 📖 TinkersSearch Wiki
 
@@ -27,7 +27,9 @@
 
 ---
 
-### 概述 {#c-概述}
+#
+
+## 概述
 
 TinkersSearch 是一个客户端模组，为匠魂冶炼炉 GUI 添加了强大的流体搜索面板。您可以快速搜索、过滤和与冶炼炉中的流体进行交互。
 
@@ -45,9 +47,11 @@ TinkersSearch 是一个客户端模组，为匠魂冶炼炉 GUI 添加了强大�
 
 ---
 
+#
+
 ---
 
-# English Documentation
+## English
 
 ## 📖 TinkersSearch Wiki
 
@@ -70,7 +74,9 @@ Welcome to the TinkersSearch Wiki! This guide will help you get started with Tin
 
 ---
 
-### Overview {#e-overview}
+#
+
+## Overview
 
 TinkersSearch is a client-side mod that adds a powerful fluid search panel to the Tinkers' Construct Smeltery GUI. It allows you to search, filter, and interact with fluids in your smeltery quickly and efficiently.
 
@@ -87,3 +93,5 @@ TinkersSearch is a client-side mod that adds a powerful fluid search panel to th
 | 📦 Lightweight | Client-side only, performance optimized |
 
 ---
+
+#

@@ -2,7 +2,9 @@
 
 ---
 
-### 故障排除 {#c-故障排除}
+## 中文
+
+## 故障排除
 
 #### 面板打不开
 
@@ -39,9 +41,13 @@
 
 ---
 
+#
+
 ---
 
-### Troubleshooting {#e-troubleshooting}
+## English
+
+## Troubleshooting
 
 #### Panel Not Opening
 
@@ -77,3 +83,5 @@ If you encounter issues, check the logs:
 Look for entries starting with `Tinker's Search:` for mod-specific messages.
 
 ---
+
+#

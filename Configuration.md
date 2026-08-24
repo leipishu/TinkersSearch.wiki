@@ -2,7 +2,9 @@
 
 ---
 
-### 配置 {#c-配置}
+## 中文
+
+## 配置
 
 #### 服务器端
 
@@ -28,9 +30,13 @@ TinkersSearch 是 **纯客户端** 模组，无需服务器配置。
 
 ---
 
+#
+
 ---
 
-### Configuration {#e-configuration}
+## English
+
+## Configuration
 
 #### Server-Side
 
@@ -55,3 +61,5 @@ You can customize panel behavior in `PanelConfig.java` (requires recompilation):
 | `SCROLL_SPEED` | 16 | Scroll speed |
 
 ---
+
+#

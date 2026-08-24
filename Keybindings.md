@@ -2,7 +2,9 @@
 
 ---
 
-### 按键绑定 {#c-按键绑定}
+## 中文
+
+## 按键绑定
 
 #### 默认按键
 
@@ -23,9 +25,13 @@
 
 ---
 
+#
+
 ---
 
-### Keybindings {#e-keybindings}
+## English
+
+## Keybindings
 
 #### Default Keys
 
@@ -45,3 +51,5 @@
 4. Click **Done**
 
 ---
+
+#

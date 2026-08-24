@@ -2,7 +2,9 @@
 
 ---
 
-### 合金模式 {#c-合金模式}
+## 中文
+
+## 合金模式
 
 合金模式帮助您找到可以用选定材料制作哪些合金。它会分析所有可用的合金配方，并根据冶炼炉当前温度和可用流体显示结果。
 
@@ -63,9 +65,13 @@
 
 ---
 
+#
+
 ---
 
-### Alloy Mode {#e-alloy-mode}
+## English
+
+## Alloy Mode
 
 Alloy mode helps you find what alloys you can make with a selected material. It analyzes all available alloy recipes and shows you the results based on your smeltery's current temperature and available fluids.
 
@@ -125,3 +131,5 @@ The execution count shows how many times you can perform the alloy recipe with y
 - Execution count: `min(270/90, 288/144) = min(3, 2) = 2 times`
 
 ---
+
+#

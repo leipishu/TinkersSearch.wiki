@@ -2,6 +2,8 @@
 
 ---
 
+## 中文
+
 ## 贡献
 
 欢迎贡献！提交 Pull Request 前请阅读 [贡献指南](https://github.com/leipishu/TinkersSearch/blob/main/CONTRIBUTING.md)。
@@ -32,6 +34,8 @@
 ---
 
 ---
+
+## English
 
 ## Contributing
 

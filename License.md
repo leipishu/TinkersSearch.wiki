@@ -2,6 +2,8 @@
 
 ---
 
+## 中文
+
 ## 许可证
 
 TinkersSearch 使用 MIT 许可证。
@@ -9,6 +11,8 @@ TinkersSearch 使用 MIT 许可证。
 ---
 
 ---
+
+## English
 
 ## License
 
